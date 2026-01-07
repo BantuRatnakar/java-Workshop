@@ -1,0 +1,7 @@
+1. Create a class circle and use inheritance to create another class cylinder from it & create a method for area and volume
+
+2. Create a class rectangle and use inheritance to create another class cuboid, try to keep it as close to the real-world scenario as possible create methods for area & volume also create getters and setters
+
+3. what is the order of constructor execution for the following inheritance hierarchy
+keep
+Pinned
